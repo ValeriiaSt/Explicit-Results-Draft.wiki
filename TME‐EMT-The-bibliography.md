@@ -7,3 +7,35 @@ Some explicit zero-free regions for Hecke {L}-functions. J. Number Theory, 145, 
 ### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
+
+
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+
+### Uuu 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+
