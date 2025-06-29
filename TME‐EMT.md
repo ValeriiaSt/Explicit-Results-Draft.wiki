@@ -6,7 +6,7 @@ TEST: Another reference: [brubles2](https://github.com/ValeriiaSt/Explicit-Resul
 
 TEST: Another reference: [brubles3](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#color{A40000}-mbox{Koston-Erick-Berra-Steve-2014}})
 
-TEST: Another reference: [brubles3](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#$\color{A40000}{Uuu2}$)
+TEST: Another reference: [brubles4](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#$\color{#A40000}{Uuu2}$)
 
 
 $\color{#A40000}{ \mbox{Koston, Erick \\& Berra, Steve. 2014}}$
