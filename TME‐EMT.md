@@ -1,3 +1,8 @@
 This repository hosts the content of the website [TME-EMT](https://ramare-olivier.github.io/TME-EMT/accueil.html), which is being transferred here to make future maintenance and contributions easier. The goal is to preserve the structure and materials of the original site while making further updates and extensions easier to implement through GitHub's collaborative tools and integrated wiki system.This repository hosts the content of the website [TME-EMT](https://ramare-olivier.github.io/TME-EMT/accueil.html), which is being transferred here to make future maintenance and contributions easier. The goal is to preserve the structure and materials of the original site while making further updates and extensions easier to implement through GitHub's collaborative tools and integrated wiki system.
 
 TEST: A reference: [brubles](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#Uuu)
+
+TEST: Another reference: [brubles2](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colorA40000mboxKoston,%20Erick%20\\&%20Berra,%20Steve.%202014}})
+
+
+$\color{#A40000}{ \mbox{Koston, Erick \\& Berra, Steve. 2014}}$
