@@ -35,6 +35,18 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+### $\color{#A40000}{ \mbox{Axler, Christian. 2016}}$ 
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
 ### Uuu 
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
