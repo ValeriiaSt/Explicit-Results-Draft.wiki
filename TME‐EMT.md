@@ -11,9 +11,9 @@ TEST: Another reference: [brubles3](https://github.com/ValeriiaSt/Explicit-Resul
 
 TEST: Another reference: [brubles4](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000uuu2)
 
-TEST: Another reference: [brubles5](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxuuu3-aq)
+TEST: Another reference: [brubles5](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxuuu3-aquu)
 
-### $\color{#A40000}{\mbox{Uuu3, aq}}$ 
+### $\color{#A40000}{\mbox{Uuu3, aq \\& uu}}$
 
 $\color{#A40000}{\mbox{Uuu3}}$ 
 
