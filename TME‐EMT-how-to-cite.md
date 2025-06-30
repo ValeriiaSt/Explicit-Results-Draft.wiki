@@ -1,4 +1,4 @@
-# How to cite
+# How to cite the references in the text
 
 ### In this section, we list all the references in page "the bibliography" and the proper code to cite them (every entry in the "the bibliography" page must have an unique counterpart in this page.
 
