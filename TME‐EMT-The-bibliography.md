@@ -53,7 +53,7 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{Uuu2}$ 
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
-### $\color{#A40000}{\mbox{Uuu3, aq}}$
+### $\color{#A40000}{\mbox{Uuu3, aq \\& uu}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
 ### $\color{#A40000}{ \mbox{Koston, Erick \\& Berra, Steve. 2014}}$
