@@ -26,7 +26,7 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{\mbox{Koston, Erick \\& Berra, Steve. 2014}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
-### $\color{#A40000}{\mbox{Ahn, Jeounghwan \\& Kwon, Steve. 2014}}$
+### $\color{#A40000}{\mbox{Ahn, Jeounghwan \\& Kwon, Sounhi. 2014}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
 
