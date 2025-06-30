@@ -2,7 +2,7 @@ This repository hosts the content of the website [TME-EMT](https://ramare-olivie
 
 TEST: A reference: [brubles](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#Uuu)
 
-TEST: Another reference: [brubles2](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxKoston-ErickBerra-Steve-2014$)
+TEST: Another reference: [brubles2](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxKoston-Erick--Berra-Steve-2014$)
 
 ### $\color{#A40000}{ \mbox{Koston, Erick \\& Berra, Steve. 2014}}$
 Chimichanga.
