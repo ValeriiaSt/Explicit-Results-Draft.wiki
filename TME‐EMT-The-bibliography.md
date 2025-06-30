@@ -26,6 +26,9 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{\mbox{Koston, Erick \\& Berra, Steve. 2014}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
+### $\color{#A40000}{\mbox{Ahn, Erick \\& Berra, Steve. 2014}}$
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+
 
 ### $\color{#A40000}{ \mbox{Ahn, Jeounghwan \\& Kwon, Sounhi. 2014}}$
 Some explicit zero-free regions for Hecke {L}-functions. J. Number Theory, 145, 433--473.
