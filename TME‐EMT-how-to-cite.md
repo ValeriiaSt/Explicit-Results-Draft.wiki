@@ -1,6 +1,6 @@
 TEST: Another reference: [brubles0](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeounghwan--kwon-sounhi-2014)
 
-TEST: Another reference: [brubles0](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeoung--hwan--kwon-sounhi-2014)
+TEST: Another reference: [brublesTT](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeoung-hwan--kwon-sounhi-2014)
 
 <!--- ### $\color{#A40000}{ \mbox{Ahn, Jeounghwan \\& Kwon, Sounhi. 2014}}$ --->
 
