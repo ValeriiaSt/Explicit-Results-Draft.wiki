@@ -1,6 +1,6 @@
 # How to cite the references in the text
 
-### In this section, we list all the references in page "the bibliography" and the proper code to cite them (every entry in the "the bibliography" page must have an unique counterpart in this page.
+### In this section, we list all the references in page "the bibliography" and the proper code to cite them (every entry in the "the bibliography" page must have an unique counterpart in this page).
 
 ### $\color{#A40000}{\mbox{Ahn, Jeoung-Hwan \\& Kwon, Soun-Hi. 2014}}$
 
