@@ -1,6 +1,8 @@
-<pre>To cite </pre> 
+ 
 
- [\[Ahn \& Kwon, 2014\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeoung-hwan--kwon-soun-hi-2014)
+Use the command `[\[Ahn \& Kwon, 2014\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeoung-hwan--kwon-soun-hi-2014)`
+
+[\[Ahn \& Kwon, 2014\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeoung-hwan--kwon-soun-hi-2014)
 
 <!--- ### $\color{#A40000}{ \mbox{Ahn, Jeounghwan \\& Kwon, Sounhi. 2014}}$ --->
 
