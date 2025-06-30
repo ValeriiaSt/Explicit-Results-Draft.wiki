@@ -13,8 +13,3 @@ TEST: Another reference: [brubles4](https://github.com/ValeriiaSt/Explicit-Resul
 
 TEST: Another reference: [brubles5](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxuuu3-aq--uu)
 
-### $\color{#A40000}{\mbox{Uuu3, aq \\& uu}}$
-
-$\color{#A40000}{\mbox{Uuu3}}$ 
-
-$\color{#A40000}{ \mbox{Koston, Erick \\& Berra, Steve. 2014}}$
