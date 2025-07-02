@@ -20,8 +20,6 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{\mbox{uuuuuuuuuuuuuuuu}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
-### $\color{#A40000}{\mbox{Büthe, Jan. 2016}}$
-New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
 ### $\color{#A40000}{\mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
@@ -29,7 +27,7 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{\mbox{Axler, Christian. 2016}}$ 
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
-### $\color{#A40000}{\mbox{Büthe, Jan. 2016}}$ 
+### $\color{#A40000}{\mbox{Büthe, Jan. 2016}}$
 Estimating $\pi(x)$ and related functions under partial RH assumptions. Math. Comp., 85(301), 2483--2498.
 
 ### $\color{#A40000}{\mbox{Rosser, J.B, \\& Schoenfeld, L. 1962}}$
