@@ -4,7 +4,7 @@
 
 ![](https://github.com/ValeriiaSt/Explicit-Results-Draft/blob/main/Cheb2.png)
 
-#### Fully explicit results in multiplicative number theory are often scattered through the literature. The aim of this site is to present annotated bibliographies in order to keep track of the current knowledge. The acronym TME-EMT stands for Théorie Multiplicative Explicite des nombres  /  Explicit Multiplicative number Theory. The TME-EMT project started in (???) and it was transferred from the website [TME-EMT](https://ramare-olivier.github.io/TME-EMT/accueil.html) to this webpage in 2025 in order to make future maintenance and contributions easier.
+#### Fully explicit results in multiplicative number theory are often scattered through the literature. The aim of this site is to present annotated bibliographies in order to keep track of the current knowledge. The acronym TME-EMT stands for Théorie Multiplicative Explicite des nombres  /  Explicit Multiplicative number Theory. The TME-EMT project started in (???) and it was transferred from the website [TME-EMT](https://ramare-olivier.github.io/TME-EMT/accueil.html) to this webpage in 2025 in order to make future maintenance and contributions easier. New contributions are welcome. Instructions on how to contribute are available [here](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90ETM-How-to-contribute).
 
 # Types of explicit results
 ## Averages of arithmetical functions
