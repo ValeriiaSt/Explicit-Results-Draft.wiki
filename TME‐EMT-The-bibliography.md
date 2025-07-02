@@ -20,7 +20,7 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{\mbox{uuuuuuuuuuuuuuuu}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
-### $\color{#A40000}{\mbox{Büthe, J}}$
+### $\color{#A40000}{\mbox{Büthe, Jan.}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
 ### $\color{#A40000}{\mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$
