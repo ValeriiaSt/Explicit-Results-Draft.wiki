@@ -10,6 +10,7 @@
 * [The bibliography](TME‐EMT-The-bibliography)
 
 * [How to cite](TME‐EMT-how-to-cite)
+* [How to contribute](TME‐EMT-how-to-contribute)
 
 
 
