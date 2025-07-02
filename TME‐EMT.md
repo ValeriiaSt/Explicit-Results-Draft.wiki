@@ -6,7 +6,6 @@
 
 #### Fully explicit results in multiplicative number theory are often scattered through the literature. The aim of this site is to present annotated bibliographies in order to keep track of the current knowledge. The acronym TME-EMT stands for Théorie Multiplicative Explicite des nombres  /  Explicit Multiplicative number Theory. The TME-EMT project started in (???) and it was transferred from the website [TME-EMT](https://ramare-olivier.github.io/TME-EMT/accueil.html) to this webpage in 2025 in order to make future maintenance and contributions easier.
 
-# The list of topics
-
-* Averages of arithmetical functions
-* * [Explicit bounds on primes](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/Explicit-bounds-on-primes)
+# Types of explicit results
+## Averages of arithmetical functions
+* [Explicit bounds on primes](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/Explicit-bounds-on-primes)
