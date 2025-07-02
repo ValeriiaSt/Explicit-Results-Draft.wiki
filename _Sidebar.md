@@ -1,12 +1,12 @@
  [TME-EMT](TME‐EMT)
 
--Types of explicit results
+* Types of explicit results
 
---[Explicit bounds on primes](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/Explicit-bounds-on-primes)
+** [Explicit bounds on primes](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/Explicit-bounds-on-primes)
 
--[The bibliography](TME‐EMT-The-bibliography)
+* [The bibliography](TME‐EMT-The-bibliography)
 
--[How to cite](TME‐EMT-how-to-cite)
+* [How to cite](TME‐EMT-how-to-cite)
 
 
 
