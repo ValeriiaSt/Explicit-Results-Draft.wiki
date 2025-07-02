@@ -8,5 +8,8 @@ Use the command `[\[Ahn \& Kwon, 2014\]](https://github.com/ValeriiaSt/Explicit-
 
 ### $\color{#A40000}{\mbox{Axler, Christian. 2016}}$ 
 Use the command `[\[Axler, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxaxler-christian-2016)` to cite [\[Axler, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxaxler-christian-2016).
+ 
+### $\color{#A40000}{\mbox{Rosser, J.B, \\& Schoenfeld, L. 1962}}$
+Use the command `[\[Rosser \& Schoenfeld, 1962\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxaxler-christian-2016)` to cite [\[Axler, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-j-b--schoenfeld-l-1962).
 
 
