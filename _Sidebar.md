@@ -2,7 +2,7 @@
 
 * Types of explicit results
 
-** [Explicit bounds on primes](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/Explicit-bounds-on-primes)
+* * [Explicit bounds on primes](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/Explicit-bounds-on-primes)
 
 * [The bibliography](TME‐EMT-The-bibliography)
 
