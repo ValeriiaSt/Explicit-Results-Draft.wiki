@@ -29,8 +29,8 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{\mbox{Axler, Christian. 2016}}$ 
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
-
-Rosser, J.B., & Schoenfeld, L. 1962
+### $\color{#A40000}{\mbox{Büthe, Jan. 2016}}$ 
+Estimating $\pi(x)$ and related functions under partial RH assumptions. Math. Comp., 85(301), 2483--2498.
 
 ### $\color{#A40000}{\mbox{Rosser, J.B, \\& Schoenfeld, L. 1962}}$
 Approximate formulas for some functions of prime numbers. Illinois J. Math., 6, 64--94.
