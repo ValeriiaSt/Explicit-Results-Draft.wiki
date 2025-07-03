@@ -1,13 +1,11 @@
 # The TME-EMT project: the bibliography
 
-<a id="AK2014"></a>  $\color{#A40000}{\large \mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$
+<a id="AnhKwon14"></a>  $\color{#A40000}{\large \mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$ Some explicit zero-free regions for Hecke {L}-functions. J. Number Theory, 145, 433--473.
 
-New bounds for the prime counting function. Integers, 16, Paper No. A22, 15. (??)
-
-### $\color{#A40000}{\mbox{Axler, Christian. 2016}}$ 
+<a id="Axler16"></a> $\color{#A40000}{\large\mbox{Axler, Christian. 2016}}$ 
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
-### $\color{#A40000}{\mbox{Büthe, Jan. 2016}}$
+<a id="Buthe16"></a> $\color{#A40000}{\large \mbox{Büthe, Jan. 2016}}$
 Estimating $\pi(x)$ and related functions under partial RH assumptions. Math. Comp., 85(301), 2483--2498.
 
 ### $\color{#A40000}{\mbox{Büthe, Jan. 2018}}$
