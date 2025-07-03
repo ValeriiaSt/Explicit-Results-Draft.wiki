@@ -1,5 +1,6 @@
 # The TME-EMT project: the bibliography
 
+<!-- 
 ### $\color{#A40000}{\mbox{uuuuuuuuuuuuuuuu}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{\mbox{uuuuuuuuuuuuuuuu}}$
@@ -19,7 +20,8 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{\mbox{uuuuuuuuuuuuuuuu}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{\mbox{uuuuuuuuuuuuuuuu}}$
-New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
+New bounds for the prime counting function. Integers, 16, Paper No. A22, 15. 
+-->
 
 ### $\color{#A40000}{\mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
@@ -30,14 +32,16 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{\mbox{Büthe, Jan. 2016}}$
 Estimating $\pi(x)$ and related functions under partial RH assumptions. Math. Comp., 85(301), 2483--2498.
 
+### $\color{#A40000}{\mbox{Fiori, A. \\& Kadiri, H. \\& Swidinsky, J. 2023}}$
+Sharper bounds for the Chebyshev function $\psi(x)$. J. Math. Anal. Appl., 527, no. 127426, 28 pp., MR4598939.
+
 ### $\color{#A40000}{\mbox{Platt, D., \\& Trudgian, T. 2021}}$
 The Riemann hypothesis is true up to $3\cdot10^{12}$. Bull. Lond. Math. Soc., 53, no. 3, 792–-797.
 
 ### $\color{#A40000}{\mbox{Rosser, J.B, \\& Schoenfeld, L. 1962}}$
 Approximate formulas for some functions of prime numbers. Illinois J. Math., 6, 64--94.
 
-
-
-
+### $\color{#A40000}{\mbox{Schoenfeld, L. 1976}}$
+Sharper bounds for the Chebyshev functions $\theta (x)$ and $\psi(x)$. II. J. Math. Comp., 30, no. 134, 337--360.
 
 
