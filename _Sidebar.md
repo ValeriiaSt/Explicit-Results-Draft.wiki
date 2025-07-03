@@ -8,6 +8,7 @@
   * [Explicit pointwise upper bounds for some arithmetic functions](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/Explicit-pointwise-upper-bounds-for-some-arithmetic-functions)
 
 * [The bibliography](TME‐EMT-The-bibliography)
+* [The bibliography](TME‐EMT-The-bibliography-test)
 
 * [How to cite](TME‐EMT-how-to-cite)
 * [How to contribute](TME‐ETM-How-to-contribute)
