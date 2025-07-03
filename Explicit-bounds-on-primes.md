@@ -5,7 +5,7 @@ The bounds for prime-counting functions are closely related with the zero-free r
 * A zero free region of the form $\eta(T) = C / (\log t)^{2/3} (\log \log t)^{1/3}$ (due to Korobov and Vinogradov), where $C > 0$ is a constant, implies $|\psi(x)-x| \leq x \cdot \exp \left( - C \dfrac{(\log x)^{3/5}}{(\log \log x)^{1/5}} \right)$.
 * The Riemann Hypothesis (RH) implies $|\psi(x)-x| \leq C \sqrt{x} \log^2 x$.
 
-The best published results of the first type are in [\[Fiori \& Kadiri \& Swidinsky, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxfiori-a--kadiri-h--swidinsky-j-2023), and of the second in [\[Johnston \& Yang, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxjohnston-dr--yang-a-2023).
+The best published results of the first type are in [\[Fiori \& Kadiri \& Swidinsky, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#FKS23), and of the second in [\[Johnston \& Yang, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#JY23).
 
 **Theorem ([\[Schoenfeld, 1976\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxschoenfeld-l-1976)).** 
 Under RH, the following bounds hold:
