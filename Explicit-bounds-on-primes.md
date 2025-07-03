@@ -16,7 +16,7 @@ Under RH, the following bounds hold:
 &|\pi(x)-\mathrm{Li}(x)| \leq \dfrac{\sqrt{x}}{8\pi} \log x \quad \text{when } x > 2657,
 \end{align}
 ```
-where $\mathrm{Li}(x) - \int_{2}^x \frac{dt}{\log t}$.
+where $\mathrm{Li}(x) = \int_{2}^x \frac{dt}{\log t}$.
 
  In [\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxbüthe-jan-2016), the author provides the same bounds in the range for $x$ dependent on the height of `partial' RH.
 
