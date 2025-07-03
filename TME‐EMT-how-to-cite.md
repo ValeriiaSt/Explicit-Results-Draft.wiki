@@ -9,8 +9,12 @@ Use the command `[\[Ahn \& Kwon, 2014\]](https://github.com/ValeriiaSt/Explicit-
 ### $\color{#A40000}{\mbox{Axler, Christian. 2016}}$ 
 Use the command `[\[Axler, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxaxler-christian-2016)` to cite [\[Axler, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxaxler-christian-2016).
 
-### $\color{#A40000}{\mbox{Büthe, Jan. 2016}}$ 
+### $\color{#A40000}{\mbox{Büthe, J. 2016}}$ 
 Use the command `[\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxbüthe-jan-2016)` to cite [\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxbüthe-jan-2016).
+
+### $\color{#A40000}{\mbox{Platt, D., \\& Trudgian, T. 2021}}$
+Use the command `[\[\Platt \& Trudgian, 2021\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-platt-trudgian-rh-2021)` to cite [\Platt \& Trudgian, 2021\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-platt-trudgian-rh-2021).
+
  
 ### $\color{#A40000}{\mbox{Rosser, J.B, \\& Schoenfeld, L. 1962}}$
 Use the command `[\[\Rosser \& Schoenfeld, 1962\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-jb--schoenfeld-l-1962)` to cite [\Rosser \& Schoenfeld, 1962\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-jb--schoenfeld-l-1962).
