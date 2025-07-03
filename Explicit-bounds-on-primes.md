@@ -1,6 +1,6 @@
 ## 1.  Bounds on primes, in special ranges
 
-The bounds for prime-counting functions are closely related with the zero-free regions for the Riemann zeta function $\zeta(\sigma + i t)$, which are typically of the form $\sigma > 1 - \eta(T)$ for $0 < \eta(T) \leq \frac{1}{2}$ a non-increasing function. This connection may be found in [\[Ingham, 1932\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxingham-a-e-1932), and works the following way in particular cases listed below:
+The bounds for prime-counting functions are closely related with the zero-free regions for the Riemann zeta function $\zeta(\sigma + i t)$, which are typically of the form $\sigma > 1 - \eta(T)$ for $0 < \eta(T) \leq \frac{1}{2}$ a non-increasing function. This connection may be found in [\[Ingham, 1932\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#Ingham32), and works the following way in particular cases listed below:
 * A zero free region of the form $\eta(T) = C/\log t$ (due to de la Vallée Poussin), where $C > 0$ is a constant, implies $|\psi(x)-x| \leq x \cdot \exp \left( - C \sqrt{\log x} \right)$ for a (potentially different) constant $C$.
 * A zero free region of the form $\eta(T) = C / (\log t)^{2/3} (\log \log t)^{1/3}$ (due to Korobov and Vinogradov), where $C > 0$ is a constant, implies $|\psi(x)-x| \leq x \cdot \exp \left( - C \dfrac{(\log x)^{3/5}}{(\log \log x)^{1/5}} \right)$.
 * The Riemann Hypothesis (RH) implies $|\psi(x)-x| \leq C \sqrt{x} \log^2 x$.
