@@ -4,9 +4,9 @@ Dijkstra, E. W. (1968).
 Go to statement considered harmful. 
 Communications of the ACM, 11(3), 147-148.
 
-"...the **go to** statement should be abolished..." [[Ahn\&Kwon 2014]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography-test#Ahn-kwon-2014).
+"...the **go to** statement should be abolished..." [[Ahn\&Kwon 2014]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography-test#aaa).
 
-<a id="1">[Ahn\&Kwon 2014]</a> 
+<a id="1">[aaa]</a> 
 Ahn, Jeoung-Hwan, & Kwon, Soun-Hi.,  
 New bounds for the prime counting function. 
 Integers, 16, (2014) Paper No. A22, 15. 
