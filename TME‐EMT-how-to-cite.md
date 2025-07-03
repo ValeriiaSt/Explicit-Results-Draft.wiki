@@ -12,6 +12,9 @@ Use the command `[\[Axler, 2016\]](https://github.com/ValeriiaSt/Explicit-Result
 ### $\color{#A40000}{\mbox{Büthe, J. 2016}}$ 
 Use the command `[\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxbüthe-jan-2016)` to cite [\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxbüthe-jan-2016).
 
+### $\color{#A40000}{\mbox{Fiori, A. \\& Kadiri, H. \\& Swidinsky, J. 2023}}$
+Use the command `[\[Fiori, Kadiri, Swidinsky, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000-fiori-kadiri-swidinsky-2023)` to cite [\[Fiori, Kadiri, Swidinsky, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000-fiori-kadiri-swidinsky-2023).
+
 ### $\color{#A40000}{\mbox{Platt, D., \\& Trudgian, T. 2021}}$
 Use the command `[\[Platt \& Trudgian, 2021\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-platt-trudgian-rh-2021)` to cite [\[Platt \& Trudgian, 2021\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-platt-trudgian-rh-2021).
 
