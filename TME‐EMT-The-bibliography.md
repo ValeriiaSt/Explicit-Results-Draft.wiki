@@ -1,12 +1,5 @@
 # The TME-EMT project: the bibliography
 
-## References
-<a id="1">[1]</a> 
-Dijkstra, E. W. (1968). 
-Go to statement considered harmful. 
-Communications of the ACM, 11(3), 147-148.
-
-
 ### $\color{#A40000}{\mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15. (??)
 
