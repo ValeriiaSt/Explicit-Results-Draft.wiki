@@ -23,7 +23,7 @@ Some explicit estimates for the error term in the prime number theorem. J. Math.
 <a id="PT21"></a> $\color{#A40000}{\large\mbox{Platt, D., \\& Trudgian, T. 2021}}$
 The Riemann hypothesis is true up to $3\cdot10^{12}$. Bull. Lond. Math. Soc., 53, no. 3, 792–-797.
 
-### $\color{#A40000}{\large\mbox{Rosser, J.B, \\& Schoenfeld, L. 1962}}$
+<a id="RS62"></a> $\color{#A40000}{\large\mbox{Rosser, J.B, \\& Schoenfeld, L. 1962}}$
 Approximate formulas for some functions of prime numbers. Illinois J. Math., 6, 64--94.
 
 <a id="Sho76"></a> $\color{#A40000}{\large\mbox{Schoenfeld, L. 1976}}$
