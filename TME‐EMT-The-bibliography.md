@@ -29,6 +29,3 @@ Approximate formulas for some functions of prime numbers. Illinois J. Math., 6, 
 
 ### $\color{#A40000}{\mbox{Schoenfeld, L. 1976}}$
 Sharper bounds for the Chebyshev functions $\theta (x)$ and $\psi(x)$. II. J. Math. Comp., 30, no. 134, 337--360, MR0457374 and MR0457375.
-
-
-"...the **go to** statement should be abolished..." [[1]](#1).
