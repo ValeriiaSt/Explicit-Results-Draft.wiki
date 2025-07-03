@@ -1,9 +1,14 @@
 # How to cite the references in the text
 
-### In this section, we list all the references in page "the bibliography" and the proper code to cite them (every entry in the "the bibliography" page must have an unique counterpart in this page).
+The following command creates the reference $\color{#A40000}{\large \mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$.
 
-[[Ahn\&Kwon 2014]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#AhnKwon2014).
-### $\color{#A40000}{\mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$
+`<a id="AnhKwon14"></a>  $\color{#A40000}{\large \mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$ Some explicit zero-free regions for Hecke {L}-functions. J. Number Theory, 145, 433--473.`
+
+The command for citing it is:
+
+
+
+<---!
 
 Use the command `[\[Ahn \& Kwon, 2014\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeoung-hwan--kwon-soun-hi-2014)` to cite [\[Ahn \& Kwon, 2014\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeoung-hwan--kwon-soun-hi-2014).
 
@@ -35,4 +40,4 @@ Use the command `[\[Rosser \& Schoenfeld, 1962\]](https://github.com/ValeriiaSt/
 ### $\color{#A40000}{\mbox{Schoenfeld, L. 1976}}$
 Use the command `[\[Schoenfeld, 1976\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxschoenfeld-l-1976)` to cite [\[Schoenfeld, 1976\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxschoenfeld-l-1976).
 
-
+--->
