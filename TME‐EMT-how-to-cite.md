@@ -2,6 +2,7 @@
 
 ### In this section, we list all the references in page "the bibliography" and the proper code to cite them (every entry in the "the bibliography" page must have an unique counterpart in this page).
 
+[[Ahn\&Kwon 2014]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#AhnKwon2014).
 ### $\color{#A40000}{\mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$
 
 Use the command `[\[Ahn \& Kwon, 2014\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeoung-hwan--kwon-soun-hi-2014)` to cite [\[Ahn \& Kwon, 2014\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeoung-hwan--kwon-soun-hi-2014).
