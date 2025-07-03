@@ -7,7 +7,7 @@ The bounds for prime-counting functions are closely related with the zero-free r
 
 The best published results of the first type are in [\[Fiori \& Kadiri \& Swidinsky, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#FKS23), and of the second in [\[Johnston \& Yang, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#JY23).
 
-**Theorem ([\[Schoenfeld, 1976\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxschoenfeld-l-1976)).** 
+**Theorem ([\[Schoenfeld, 1976\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#Sho76)).** 
 Under RH, the following bounds hold:
 ```math
 \begin{align}
