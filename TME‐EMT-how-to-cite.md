@@ -1,6 +1,6 @@
 # How to cite the references in the text
 
-The following command creates the reference $\color{#A40000}{\large \mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$.
+The following command creates the reference $\color{#A40000}{\large \mbox{Büthe, Jan. 2016}}$.
 
 `<a id="Buthe16"></a> $\color{#A40000}{\large \mbox{Büthe, Jan. 2016}}$
 Estimating $\pi(x)$ and related functions under partial RH assumptions. Math. Comp., 85(301), 2483--2498.`
