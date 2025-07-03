@@ -18,7 +18,7 @@ Under RH, the following bounds hold:
 ```
 where $\mathrm{Li}(x) = \int_{2}^x \frac{dt}{\log t}$.
 
- In [\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxbüthe-jan-2016), the author provides the same bounds in the range for $x$ dependent on the height of `partial' RH.
+ In [\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#Buthe16), the author provides the same bounds in the range for $x$ dependent on the height of `partial' RH.
 
 **Theorem (2016).** 
 Let $H > 0$ be such that the Riemann Hypothesis holds up to the height $H$. Then, under the condition $4.92 \sqrt{x/\log(x)} \leq H$, all estimates from the theorem above hold.
