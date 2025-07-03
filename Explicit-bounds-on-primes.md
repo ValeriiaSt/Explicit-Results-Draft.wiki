@@ -46,3 +46,8 @@ $
 $
 </div> ---!>
 
+**Theorem (Fundamental Theorem of Calculus)**  
+Let \( f \) be continuous on \([a, b] \). If \( F \) is an antiderivative of \( f \), then:  
+\[
+\int_a^b f(x) \, dx = F(b) - F(a)
+\]
