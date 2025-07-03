@@ -2,7 +2,8 @@
 
 The following command creates the reference $\color{#A40000}{\large \mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$.
 
-`<a id="AnhKwon14"></a>  $\color{#A40000}{\large \mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$ Some explicit zero-free regions for Hecke {L}-functions. J. Number Theory, 145, 433--473.`
+`<a id="Buthe16"></a> $\color{#A40000}{\large \mbox{Büthe, Jan. 2016}}$
+Estimating $\pi(x)$ and related functions under partial RH assumptions. Math. Comp., 85(301), 2483--2498.`
 
 The command for citing it is: ` [\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#Buthe16)`
 
