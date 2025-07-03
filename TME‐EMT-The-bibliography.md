@@ -32,6 +32,9 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 ### $\color{#A40000}{\mbox{Büthe, Jan. 2016}}$
 Estimating $\pi(x)$ and related functions under partial RH assumptions. Math. Comp., 85(301), 2483--2498.
 
+### $\color{#A40000}{\mbox{Büthe, Jan. 2018}}$
+An analytic method for bounding $\psi(x)$. Math. Comp., 87, no. 312, 1991--2009.
+
 ### $\color{#A40000}{\mbox{Fiori, A. \\& Kadiri, H. \\& Swidinsky, J. 2023}}$
 Sharper bounds for the Chebyshev function $\psi(x)$. J. Math. Anal. Appl., 527, no. 2, Paper No. 127426, 28 pp., MR4598939.
 
