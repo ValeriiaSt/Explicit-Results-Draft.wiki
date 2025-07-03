@@ -8,9 +8,9 @@ Assume the Riemann Hypothesis has been checked up to height $H_0$. Then when $x$
 
 ```math
 \begin{align*}
-&|\psi(x)-x| \leq \frac{\sqrt{x}}{8\pi} \log^2 x \quad \text{when } x > 59,\\
-&|\theta(x)-x| \leq \frac{\sqrt{x}}{8\pi} \log^2 x \quad \text{when } x > 599,\\
-&|\pi(x)-\mathrm{Li}(x)| \leq \frac{\sqrt{x}}{8\pi} \log x \quad \text{when } x > 2657.
+&|\psi(x)-x| \leq \dfrac{\sqrt{x}}{8\pi} \log^2 x \quad \text{when } x > 59,\\
+&|\theta(x)-x| \leq \dfrac{\sqrt{x}}{8\pi} \log^2 x \quad \text{when } x > 599,\\
+&|\pi(x)-\mathrm{Li}(x)| \leq \dfrac{\sqrt{x}}{8\pi} \log x \quad \text{when } x > 2657.
 \end{align*}
 ```
 
