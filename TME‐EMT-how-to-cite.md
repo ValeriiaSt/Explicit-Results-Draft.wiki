@@ -13,10 +13,13 @@ Use the command `[\[Axler, 2016\]](https://github.com/ValeriiaSt/Explicit-Result
 Use the command `[\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxbüthe-jan-2016)` to cite [\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxbüthe-jan-2016).
 
 ### $\color{#A40000}{\mbox{Platt, D., \\& Trudgian, T. 2021}}$
-Use the command `[\[\Platt \& Trudgian, 2021\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-platt-trudgian-rh-2021)` to cite [\Platt \& Trudgian, 2021\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-platt-trudgian-rh-2021).
+Use the command `[\[Platt \& Trudgian, 2021\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-platt-trudgian-rh-2021)` to cite [\[Platt \& Trudgian, 2021\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-platt-trudgian-rh-2021).
 
  
 ### $\color{#A40000}{\mbox{Rosser, J.B, \\& Schoenfeld, L. 1962}}$
-Use the command `[\[\Rosser \& Schoenfeld, 1962\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-jb--schoenfeld-l-1962)` to cite [\Rosser \& Schoenfeld, 1962\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-jb--schoenfeld-l-1962).
+Use the command `[\[Rosser \& Schoenfeld, 1962\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-jb--schoenfeld-l-1962)` to cite [\[Rosser \& Schoenfeld, 1962\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-jb--schoenfeld-l-1962).
+
+### $\color{#A40000}{\mbox{Schoenfeld, L. 1976}}$
+Use the command `[\[Schoenfeld, 1976\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mbox-schoenfeld-rh-1976)` to cite [\[Schoenfeld, 1976\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mbox-schoenfeld-rh-1976).
 
 
