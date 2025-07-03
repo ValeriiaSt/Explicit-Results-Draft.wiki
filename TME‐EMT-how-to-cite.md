@@ -6,6 +6,7 @@ The following command creates the reference $\color{#A40000}{\large \mbox{Büthe
 Estimating $\pi(x)$ and related functions under partial RH assumptions. Math. Comp., 85(301), 2483--2498.`
 
 The command for citing it is: ` [\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#Buthe16)`
+The result must be like this: [\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#Buthe16)
 
 
 
