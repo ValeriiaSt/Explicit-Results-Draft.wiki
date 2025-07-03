@@ -46,4 +46,4 @@ $
 $
 </div> ---!>
 
-``` ${\it Theorem (2016)}$: $\sum\limits_{j = 1}^{\infty}$  ```
+``` Theorem (2016): ```
