@@ -35,7 +35,7 @@ Estimating $\pi(x)$ and related functions under partial RH assumptions. Math. Co
 ### $\color{#A40000}{\mbox{Fiori, A. \\& Kadiri, H. \\& Swidinsky, J. 2023}}$
 Sharper bounds for the Chebyshev function $\psi(x)$. J. Math. Anal. Appl., 527, no. 2, Paper No. 127426, 28 pp., MR4598939.
 
-### $\color{#A40000}{\mbox{Ingham, A. E. 2023}}$
+### $\color{#A40000}{\mbox{Ingham, A. E. 1932}}$
 The Distribution of Prime Numbers. Cambridge University Press, New York, 1932.
 
 ### $\color{#A40000}{\mbox{Johnston, D.R., \\& Yang, A. 2023}}$
