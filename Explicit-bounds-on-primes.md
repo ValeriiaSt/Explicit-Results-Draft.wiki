@@ -23,7 +23,7 @@ where $\mathrm{Li}(x) = \int_{2}^x \frac{dt}{\log t}$.
 **Theorem (2016).** 
 Let $H > 0$ be such that the Riemann Hypothesis holds up to the height $H$. Then, under the condition $4.92 \sqrt{x/\log(x)} \leq H$, all estimates from the theorem above hold.
 
-If we use the value $H = 3 \cdot 10^{12}$ obtained in [\[Platt \& Trudgian, 2021\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-platt-trudgian-rh-2021), the assumption from the theorem becomes valid for all $x \leq 2 \cdot 10^{25}$. In addition, in [Buthe, 2018], the author obtained the better asymptotic bounds.
+If we use the value $H = 3 \cdot 10^{12}$ obtained in [\[Platt \& Trudgian, 2021\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxrosser-platt-trudgian-rh-2021), the assumption from the theorem becomes valid for all $x \leq 2 \cdot 10^{25}$. In addition, in [\[Büthe, 2018\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxb%C3%BCthe-jan-2018), the author obtained the better asymptotic bounds.
 
 **Theorem (2018).** 
 We have:
