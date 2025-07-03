@@ -4,11 +4,11 @@ The following command creates the reference $\color{#A40000}{\large \mbox{Ahn, J
 
 `<a id="AnhKwon14"></a>  $\color{#A40000}{\large \mbox{Ahn, Jeoung-Hwan, \\& Kwon, Soun-Hi. 2014}}$ Some explicit zero-free regions for Hecke {L}-functions. J. Number Theory, 145, 433--473.`
 
-The command for citing it is:
+The command for citing it is: ` [\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#Buthe16)`
 
 
 
-<---!
+<!---
 
 Use the command `[\[Ahn \& Kwon, 2014\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeoung-hwan--kwon-soun-hi-2014)` to cite [\[Ahn \& Kwon, 2014\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxahn-jeoung-hwan--kwon-soun-hi-2014).
 
