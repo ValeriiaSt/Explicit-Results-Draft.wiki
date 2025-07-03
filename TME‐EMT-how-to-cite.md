@@ -15,8 +15,10 @@ Use the command `[\[Büthe, 2016\]](https://github.com/ValeriiaSt/Explicit-Resul
 ### $\color{#A40000}{\mbox{Fiori, A. \\& Kadiri, H. \\& Swidinsky, J. 2023}}$
 Use the command `[\[Fiori, Kadiri, Swidinsky, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxfiori-a--kadiri-h--swidinsky-j-2023)` to cite [\[Fiori, Kadiri, Swidinsky, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxfiori-a--kadiri-h--swidinsky-j-2023).
 
+### $\color{#A40000}{\mbox{Johnston, D.R., \\& Yang, A. 2023}}$
+Use the command `[\[Johnston, Yang, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxjohnston-dr--yang-a-2023)` to cite [\[Johnston, Yang, 2023\]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxjohnston-dr--yang-a-2023).
 
-https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography#colora40000mboxjohnston-dr--yang-a-2023
+
 
 
 ### $\color{#A40000}{\mbox{Platt, D., \\& Trudgian, T. 2021}}$
