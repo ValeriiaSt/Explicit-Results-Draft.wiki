@@ -10,6 +10,7 @@ Communications of the ACM, 11(3), 147-148.
 Ahn, Jeoung-Hwan, & Kwon, Soun-Hi.,  
 New bounds for the prime counting function. 
 Integers, 16, (2014) Paper No. A22, 15. 
+<p style="color:red;">Red paragraph text</p>
 
 
 
