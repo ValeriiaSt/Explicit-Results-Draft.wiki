@@ -8,7 +8,7 @@ New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 <a id="Buthe16"></a> $\color{#A40000}{\large \mbox{Büthe, Jan. 2016}}$
 Estimating $\pi(x)$ and related functions under partial RH assumptions. Math. Comp., 85(301), 2483--2498.
 
-### $\color{#A40000}{\mbox{Büthe, Jan. 2018}}$
+<a id="Buthe18"></a> $\color{#A40000}{\mbox{Büthe, Jan. 2018}}$
 An analytic method for bounding $\psi(x)$. Math. Comp., 87, no. 312, 1991--2009.
 
 <a id="FKS23"></a> $\color{#A40000}{\large \mbox{Fiori, A. \\& Kadiri, H. \\& Swidinsky, J. 2023}}$
