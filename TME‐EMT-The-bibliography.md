@@ -11,13 +11,13 @@ Estimating $\pi(x)$ and related functions under partial RH assumptions. Math. Co
 ### $\color{#A40000}{\mbox{Büthe, Jan. 2018}}$
 An analytic method for bounding $\psi(x)$. Math. Comp., 87, no. 312, 1991--2009.
 
-### $\color{#A40000}{\mbox{Fiori, A. \\& Kadiri, H. \\& Swidinsky, J. 2023}}$
+<a id="FKS23"></a> $\color{#A40000}{\mbox{Fiori, A. \\& Kadiri, H. \\& Swidinsky, J. 2023}}$
 Sharper bounds for the Chebyshev function $\psi(x)$. J. Math. Anal. Appl., 527, no. 2, Paper No. 127426, 28 pp., MR4598939.
 
 <a id="Ingham32"></a> $\color{#A40000}{\large \mbox{Ingham, A. E. 1932}}$
 The Distribution of Prime Numbers. Cambridge University Press, New York, 1932.
 
-### $\color{#A40000}{\mbox{Johnston, D.R., \\& Yang, A. 2023}}$
+<a id="JY23"></a> $\color{#A40000}{\mbox{Johnston, D.R., \\& Yang, A. 2023}}$
 Some explicit estimates for the error term in the prime number theorem. J. Math. Anal. Appl. 527, no. 2, Paper No. 127460, 23 pp., MR4601071.
 
 ### $\color{#A40000}{\mbox{Platt, D., \\& Trudgian, T. 2021}}$
