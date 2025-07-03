@@ -7,10 +7,8 @@ Communications of the ACM, 11(3), 147-148.
 "...the **go to** statement should be abolished..." [[Ahn\&Kwon 2014]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography-test#AhnKwon2014).
 
 <a id="AhnKwon2014">[Ahn & Kwon 2014]</a> 
-Ahn, Jeoung-Hwan, & Kwon, Soun-Hi.,  
-New bounds for the prime counting function. 
-Integers, 16, (2014) Paper No. A22, 15. 
-<p style="color:red;">Red paragraph text</p>
+Ahn, Jeoung-Hwan, & Kwon, Soun-Hi.,  New bounds for the prime counting function. Integers, 16, (2014) Paper No. A22, 15. 
+
 
 
 
