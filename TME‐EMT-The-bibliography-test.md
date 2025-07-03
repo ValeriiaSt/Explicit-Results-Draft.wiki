@@ -1,10 +1,5 @@
 ## References
-<a style = "color:red;" id="1">[1]</a> 
-Dijkstra, E. W. (1968). 
-Go to statement considered harmful. 
-Communications of the ACM, 11(3), 147-148.
-
-"...the **go to** statement should be abolished..." [[Ahn\&Kwon 2014]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography-test#AhnKwon2014).
+ [[Ahn\&Kwon 2014]](https://github.com/ValeriiaSt/Explicit-Results-Draft/wiki/TME%E2%80%90EMT-The-bibliography-test#AhnKwon2014).
 
 # The TME-EMT project: the bibliography
 
@@ -12,7 +7,7 @@ Communications of the ACM, 11(3), 147-148.
 
  Some explicit zero-free regions for Hecke {L}-functions. J. Number Theory, 145, 433--473.
 
-### $\color{#A40000}{\mbox{Axler, Christian. 2016}}$ 
+### $\color{#A40000}{\large \mbox{Axler, Christian. 2016}}$ 
 New bounds for the prime counting function. Integers, 16, Paper No. A22, 15.
 
 ### $\color{#A40000}{\mbox{Büthe, Jan. 2016}}$
