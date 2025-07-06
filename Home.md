@@ -1,6 +1,6 @@
 <!--- This repository hosts the content of the website [TME-EMT](https://ramare-olivier.github.io/TME-EMT/accueil.html), which is being transferred here to make future maintenance and contributions easier. The goal is to preserve the structure and materials of the original site while making further updates and extensions easier to implement through GitHub's collaborative tools and integrated wiki system.This repository hosts the content of the website [TME-EMT](https://ramare-olivier.github.io/TME-EMT/accueil.html), which is being transferred here to make future maintenance and contributions easier. The goal is to preserve the structure and materials of the original site while making further updates and extensions easier to implement through GitHub's collaborative tools and integrated wiki system. --->
 
-# The TME-ETM project: Théorie Multiplicative Explicite des nombres  /  Explicit Multiplicative number Theory
+# The TME-EMT project: Théorie Multiplicative Explicite des nombres  /  Explicit Multiplicative number Theory
 
 ![](https://github.com/ValeriiaSt/Explicit-Results-Draft/blob/main/Cheb2.png)
 
